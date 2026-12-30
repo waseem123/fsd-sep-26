@@ -15,6 +15,29 @@
         #d1 {
             background-image: linear-gradient(to bottom right,lightgreen,purple);
         }
+        #d2{
+            background-image: repeating-linear-gradient(to bottom left,yellow 20%,lightgreen 30%);
+        }
+
+        #d3{
+            background-image: radial-gradient(rgb(255, 255, 255),orange,magenta,purple);
+        }
+
+        #d4{
+            background-image: repeating-radial-gradient(rgb(0, 255, 242) 30%,rgb(38, 190, 76) 50%);
+        }
+
+        #d5{
+            background-image: conic-gradient(blue,green,red,magenta,purple);
+        }
+
+        #d6{
+            background-image: conic-gradient(blue 90deg,rgb(35, 221, 35) 180deg, red 270deg);
+        }
+
+        #d7{
+            background-image: conic-gradient(blue 0deg,blue 90deg,rgb(35, 221, 35) 90deg,rgb(35, 221, 35) 180deg,purple 180deg,purple 270deg,yellow 270deg,yellow 360deg);
+        }
     </style>
 </head>
 
@@ -27,6 +50,16 @@
 
     <h2>Linear Gradient</h2>
     <div id="d1"></div>
+    <div id="d2"></div>
+
+    <h2>Radial Gradient</h2>
+    <div id="d3"></div>
+    <div id="d4"></div>
+
+    <h2>Conic Gradient</h2>
+    <div id="d5"></div>
+    <div id="d6"></div>
+    <div id="d7"></div>
 </body>
 
 </html>
